@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Scratch output from render/build runs
+*.tmp
+/tmp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+*~
+*.swp
+.vscode/
+.idea/
